@@ -1,0 +1,1 @@
+This is a stub for an eventual list of Crypter implementations.
