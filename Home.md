@@ -11,4 +11,4 @@ This is the wiki for the Ruby implementation of the Sekrat embedded encrypted ke
 
 To use Sekrat, you'll basically want to instantiate a Manager (via `Sekrat.manager`) with a Warehouse and a Crypter. If you don't feel like providing a Warehouse, then the default is used (`Sekrat::Warehouse::Memory`). Likewise, there is also a default Crypter (`Sekrat::Crypter::Passthrough`) if you don't care to specify one.
 
-That said, it's a really, really bad idea to use the defaults, so it's a very good idea to check out both the [Warehouse Implementations] page as well as the [Crypter Implementations] page. These pages both list the implementations that exist for their respective topic as well as usage instructions for them.
+That said, it's a really, really bad idea to use the defaults, so it's a very good idea to check out both the [[Warehouse Implementations]] page as well as the [[Crypter Implementations]] page. These pages both list the implementations that exist for their respective topic as well as usage instructions for them.
