@@ -1,0 +1,1 @@
+This is a stub that will eventually contain links to public Warehouse implementations.
